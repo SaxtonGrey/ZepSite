@@ -13,9 +13,14 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
-  title: "CosmicZep | Broadcast from the void",
+  title: "Zep's Void",
   description:
     "Gaming streams, strange stories, and transmissions from CosmicZep.",
+  icons: {
+    icon: "/cosmic.jpg",
+    shortcut: "/cosmic.jpg",
+    apple: "/cosmic.jpg",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
