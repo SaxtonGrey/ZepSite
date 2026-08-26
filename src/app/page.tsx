@@ -145,7 +145,7 @@ export default async function Home() {
       >
         <span>© 2026 CosmicZep</span>
         <span>Stay strange / stay tuned</span>
-        <a className="text-[#ed3a3a]" href="mailto:hello@cosmiczep.com">
+        <a className="text-[#ed3a3a]" href="mailto:cosmiczep67@gmail.com">
           Send a signal ↗
         </a>
       </footer>
