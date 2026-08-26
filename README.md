@@ -85,8 +85,6 @@ Run the importer from the project root:
 npm run import:clip -- --youtube https://youtu.be/VIDEO_ID --game "SIGNALIS" --mood "HORROR" --duration "02:41" --instagram https://www.instagram.com/cosmic_zep/ --tiktok https://www.tiktok.com/@cosmiczep67 --featured
 ```
 
-npm run import:clip -- --youtube https://www.youtube.com/shorts/YVHvjQv4bdg --game "DEAD BY DAYLIGHT" --mood "HORROR" --duration "00:27" --instagram https://www.instagram.com/p/DbQy6GAupV7/ --tiktok https://www.tiktok.com/@cosmiczep67/video/7666662869613776158 --featured
-
 The importer fetches the YouTube title, downloads its thumbnail into Sanity, creates one Clip document, links the YouTube URL, and checks for duplicate YouTube URLs first. `--game`, `--mood`, `--duration`, `--instagram`, `--tiktok`, and `--featured` are optional. Review the new document in the standalone Studio before publishing if any optional values were omitted.
 
 ## Routes

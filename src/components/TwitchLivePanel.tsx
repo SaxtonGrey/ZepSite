@@ -4,6 +4,7 @@ import {
   getTwitchProfileUrl,
 } from "@/lib/twitch";
 import type { TwitchStream } from "@/lib/twitch";
+import Image from "next/image";
 
 function formatViewers(count: number) {
   return new Intl.NumberFormat("en-US").format(count);
@@ -60,11 +61,18 @@ export function TwitchLivePanel({ stream }: { stream: TwitchStream | null }) {
 
   return (
     <div className="relative aspect-auto min-w-0 w-full min-h-[260px] overflow-hidden border border-[#ed3a3a]/60 bg-black sm:aspect-video sm:min-h-75">
+      <Image
+        src={stream.thumbnailUrl}
+        alt=""
+        fill
+        sizes="(max-width: 1024px) 100vw, 50vw"
+        className="object-cover opacity-50"
+      />
       <iframe
         src={playerUrl.toString()}
         title="CosmicZep live on Twitch"
         allowFullScreen
-        className="absolute inset-0 h-full w-full"
+        className="absolute inset-0 z-10 h-full w-full"
       />
       <div className="pointer-events-none absolute left-4 top-4 flex items-center gap-2 bg-[#ed3a3a] px-3 py-2 text-[10px] font-bold uppercase tracking-[.16em]">
         <span className="h-2 w-2 animate-pulse rounded-full bg-white" /> Live

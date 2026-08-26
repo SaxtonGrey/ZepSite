@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ClipCard } from "@/components/ClipCard";
+import { SiteNav } from "@/components/SiteNav";
 import { TwitchLivePanel } from "@/components/TwitchLivePanel";
 import { getFeaturedClips } from "@/content/repository";
 import { getTwitchStream } from "@/lib/twitch";
@@ -12,37 +13,7 @@ export default async function Home() {
   ]);
   return (
     <main>
-      <nav className="container flex min-h-24 flex-wrap items-center justify-between gap-4 border-b border-white/10 py-4">
-        <Link href="/" className="display text-xl font-black tracking-tight">
-          <span className="mr-3 inline-flex h-9 w-9 overflow-hidden rounded-full border border-[#ed3a3a] align-middle">
-            <Image
-              src="/ZepPFP.jpg"
-              alt=""
-              width={36}
-              height={36}
-              className="object-cover"
-            />
-          </span>
-          <span className="text-[#ed3a3a]">✦</span> COSMICZEP
-        </Link>
-        <div className="hidden items-center gap-9 text-xs font-bold uppercase tracking-[.16em] text-[#9a9290] md:flex">
-          <Link className="hover:text-white" href="/journal">
-            Journal
-          </Link>
-          <a className="hover:text-white" href="#clips">
-            Clips
-          </a>
-          <a className="hover:text-white" href="#about">
-            About
-          </a>
-        </div>
-        <a
-          href="https://discord.gg/CdXMZhEYf"
-          className="shrink-0 border border-[#ed3a3a] px-3 py-2 text-[10px] font-bold uppercase tracking-[.12em] text-[#ed3a3a] transition hover:bg-[#ed3a3a] hover:text-white sm:px-4 sm:text-xs sm:tracking-[.14em]"
-        >
-          Join the signal ↗
-        </a>
-      </nav>
+      <SiteNav />
       <section className="container grid min-h-150 items-center gap-12 py-14 sm:py-20 lg:grid-cols-[1.08fr_.92fr]">
         <div className="relative z-10 text-center lg:text-left">
           <p className="eyebrow mb-7">Transmission 001 / online</p>
@@ -94,7 +65,7 @@ export default async function Home() {
             </h2>
           </div>
           <a
-            className="hidden text-xs font-bold uppercase tracking-[.16em] text-[#ed3a3a] hover:text-white sm:block"
+            className="shrink-0 self-end text-right text-[10px] font-bold uppercase tracking-[.12em] text-[#ed3a3a] hover:text-white sm:text-xs sm:tracking-[.16em]"
             href="/clips"
           >
             View all transmissions ↗
